@@ -63,8 +63,7 @@ jobs:
       - name: Run unit tests
         run: ./gradlew testFossDebugUnitTest --stacktrace
 
-      - name: Generate test coverage report
-        run: ./gradlew jacocoTestReport
+
 
       - name: Upload test results
         if: always()
@@ -73,11 +72,7 @@ jobs:
           name: unit-test-results
           path: app/build/reports/tests/testDebugUnitTest/
 
-      - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v4
-        with:
-          files: app/build/reports/jacoco/jacocoTestReport/jacocoTestReport.xml
-          flags: unittests
+
 
   instrumented-tests:
     name: Instrumented Tests
