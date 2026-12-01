@@ -26,7 +26,7 @@ jobs:
         run: chmod +x gradlew
 
       - name: Run Lint
-        run: ./gradlew lintDebug
+        run: ./gradlew lintFossDebug
 
       - name: Upload lint report
         if: always()
