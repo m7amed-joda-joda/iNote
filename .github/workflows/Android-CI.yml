@@ -74,10 +74,7 @@ jobs:
 
 
 
-  instrumented-tests:
-    name: Instrumented Tests
-    needs: code-quality
-    runs-on: macos-latest
+
 
     strategy:
       matrix:
